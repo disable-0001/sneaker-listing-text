@@ -1,6 +1,6 @@
 # Sneaker listing text generator for Vinted, Wallapop and eBay
 
-Type the facts of a pair and copy a title and a description. Open the page: [English](https://disable-0001.github.io/sneaker-listing-text/), [Deutsch](https://disable-0001.github.io/sneaker-listing-text/de/), [Français](https://disable-0001.github.io/sneaker-listing-text/fr/), [Español](https://disable-0001.github.io/sneaker-listing-text/es/), [Italiano](https://disable-0001.github.io/sneaker-listing-text/it/).
+Type the facts of a pair and copy a title and a description. Open the page: [English](https://disable-0001.github.io/sneaker-listing-text/), [Deutsch](https://disable-0001.github.io/sneaker-listing-text/de/), [Français](https://disable-0001.github.io/sneaker-listing-text/fr/), [Español](https://disable-0001.github.io/sneaker-listing-text/es/), [Italiano](https://disable-0001.github.io/sneaker-listing-text/it/), [Nederlands](https://disable-0001.github.io/sneaker-listing-text/nl/), [Polski](https://disable-0001.github.io/sneaker-listing-text/pl/), [Português](https://disable-0001.github.io/sneaker-listing-text/pt/).
 
 - **Eight languages for the text:** English, German, French, Spanish, Italian, Dutch, Polish and Portuguese.
 - **Title length:** at most 100 characters for Vinted, 50 for Wallapop and 80 for eBay. If the title is too long, the colour leaves first and the style code second.
